@@ -60,6 +60,7 @@ Other lists.
 ## Other websites
 - [4 day week](https://4dayweek.io/)
 - [Ai & Machine Learning Jobs](https://job.careers/)
+- [AI Training Pay](https://www.aitrainingpay.com/) - Remote AI training jobs (RLHF, data annotation, expert review) from 16 platforms, with listed pay.
 - [aijobs.ai](https://aijobs.ai/remote)
 - [ArbeitNow](https://www.arbeitnow.com) - Focus on Germany.
 - [ArtStation](https://www.artstation.com/jobs/all) - Focus on gaming.
