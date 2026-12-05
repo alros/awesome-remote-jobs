@@ -77,6 +77,7 @@ Other lists.
 - [Echojobs](https://echojobs.io)
 - [EU Remote Jobs](https://euremotejobs.com) - Focus on Europe.
 - [Eures](https://eures.europa.eu/index_en) - By the EU Commission.
+- [Euro Top Tech](https://www.eurotoptech.com) - Focus on Europe.
 - [FleX Jobs](https://www.flexjobs.com) - It requires a subscription.
 - [Found.dev](https://found.dev/)
 - [FoundRole](https://foundrole.com/) - Focus on Texas.
