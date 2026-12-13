@@ -121,6 +121,7 @@ Other lists.
 - [RemoteFetch](https://remotefetch.com/) - Mostly US-based.
 - [Remotesome](https://www.remotesome.com)
 - [RemoteWX](https://remotewx.com)
+- [RoleFinder](https://jobsdato.com/jobs/remote) - Remote roles from employers' own career pages, by role and country.
 - [Sailonchain](https://sailonchain.com) - Focus on cryptocurency.
 - [Skillsearch](https://www.skillsearch.com/) - Focus on gaming.
 - [Skip The Drive](https://www.skipthedrive.com)
