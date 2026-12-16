@@ -121,6 +121,7 @@ Other lists.
 - [RemoteFetch](https://remotefetch.com/) - Mostly US-based.
 - [Remotesome](https://www.remotesome.com)
 - [RemoteWX](https://remotewx.com)
+- [remoteYes](https://remoteyes.io/) - Remote jobs with location filters, an AI job-search assistant, and original posting links.
 - [Sailonchain](https://sailonchain.com) - Focus on cryptocurency.
 - [Skillsearch](https://www.skillsearch.com/) - Focus on gaming.
 - [Skip The Drive](https://www.skipthedrive.com)
