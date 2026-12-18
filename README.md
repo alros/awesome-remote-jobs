@@ -151,6 +151,7 @@ Not the first choice to find remote jobs in software development, but still usef
 - [Digital Marketing Jobs](https://www.digitalmarketingjobs.com) - Digital Marketing, SEO, social media, and more.
 - [Dribble](https://dribbble.com) - Creative jobs.
 - [Hanzilla Jobs Remote Canada](https://jobs.hanzilla.co/) - Canadian student and recent-grad remote jobs.
+- [Health Vietnam Jobs](https://healthvietnam.com/jobs/location/hybrid) - Free Vietnam HealthTech & clinical hybrid/remote roles.
 - [Monster](https://www.monster.com)
 - [People-First Jobs](https://peoplefirstjobs.com)
 - [RobotTraining.jobs](https://robottraining.jobs/) - Focus on training robots.
