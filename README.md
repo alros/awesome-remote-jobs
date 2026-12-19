@@ -94,6 +94,7 @@ Other lists.
 - [Jaabz](https://jaabz.com/jobs/remote)
 - [Job&Careers](https://job.careers) - Free remote jobs from ATS like greenhouse, lever, workable etc.
 - [Jobgether](https://jobgether.com)
+- [JobPup](https://jobpup.com/) - Remote jobs sorted by profession (nurses, lawyers, doctors, engineers, scientists), with pay shown.
 - [Jobspresso](https://jobspresso.co/)
 - [Justjoin.it](https://justjoin.it/) - Focus on tech in Europe.
 - [JustRemote](https://justremote.co)
