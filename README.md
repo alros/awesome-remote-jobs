@@ -94,6 +94,7 @@ Other lists.
 - [Jaabz](https://jaabz.com/jobs/remote)
 - [Job&Careers](https://job.careers) - Free remote jobs from ATS like greenhouse, lever, workable etc.
 - [Jobgether](https://jobgether.com)
+- [Jobicy](https://jobicy.com) - Remote jobs with salary ranges; free API, no key.
 - [Jobspresso](https://jobspresso.co/)
 - [Justjoin.it](https://justjoin.it/) - Focus on tech in Europe.
 - [JustRemote](https://justremote.co)
