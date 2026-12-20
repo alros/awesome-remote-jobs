@@ -60,6 +60,7 @@ Other lists.
 ## Other websites
 - [4 day week](https://4dayweek.io/)
 - [Ai & Machine Learning Jobs](https://job.careers/)
+- [AI Jobs Expert](https://aijobsexpert.com/rankings) - Remote AI training and evaluation roles (2,999 roles across 9 platforms) with published per-platform pay data.
 - [aijobs.ai](https://aijobs.ai/remote)
 - [ArbeitNow](https://www.arbeitnow.com) - Focus on Germany.
 - [ArtStation](https://www.artstation.com/jobs/all) - Focus on gaming.
