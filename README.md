@@ -106,6 +106,7 @@ Other lists.
 - [OfferZen](https://www.offerzen.com)
 - [OmniJobs](https://omnijobs.io)
 - [Open To Work Remotely](https://www.opentoworkremote.com/)
+- [OpeningsFirst](https://openingsfirst.com/jobs/united-states/remote) - Remote jobs read from company career pages, mostly US and India. Apply links require a subscription.
 - [Powertofly](https://powertofly.com/jobs/) - Mostly US-based.
 - [PyCoder's Jobs](https://www.pythonjobshq.com) - Focus on Python.
 - [Real Work From Anywhere](https://www.realworkfromanywhere.com) - 100% remote.
