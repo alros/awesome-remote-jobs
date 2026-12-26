@@ -65,6 +65,7 @@ Other lists.
 - [ArtStation](https://www.artstation.com/jobs/all) - Focus on gaming.
 - [ASGC Game Career Resources](https://jobs.asgc.gg/) - Focus on gaming.
 - [Authentic Jobs](https://authenticjobs.com)
+- [BeeRoles](https://beeroles.com/remote-jobs/) - US tech jobs read daily from company career pages, no reposts.
 - [Career Vault](https://www.careervault.io) - Companies that prioritize employee well-being.
 - [Climatebase](https://climatebase.org/)
 - [Crossover](https://www.crossover.com/)
