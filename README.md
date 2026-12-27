@@ -65,6 +65,7 @@ Other lists.
 - [ArtStation](https://www.artstation.com/jobs/all) - Focus on gaming.
 - [ASGC Game Career Resources](https://jobs.asgc.gg/) - Focus on gaming.
 - [Authentic Jobs](https://authenticjobs.com)
+- [Aworkado](https://aworkado.co) - Remote-only jobs aggregated from company ATS boards.
 - [Career Vault](https://www.careervault.io) - Companies that prioritize employee well-being.
 - [Climatebase](https://climatebase.org/)
 - [Crossover](https://www.crossover.com/)
