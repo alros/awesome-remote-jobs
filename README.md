@@ -120,6 +120,7 @@ Other lists.
 - [Remote1stJobs](https://www.remote1stjobs.com/)
 - [RemoteFetch](https://remotefetch.com/) - Mostly US-based.
 - [Remotesome](https://www.remotesome.com)
+- [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
 - [RemoteWX](https://remotewx.com)
 - [Sailonchain](https://sailonchain.com) - Focus on cryptocurency.
 - [Skillsearch](https://www.skillsearch.com/) - Focus on gaming.
